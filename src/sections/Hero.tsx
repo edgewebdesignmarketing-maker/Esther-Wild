@@ -43,7 +43,7 @@ export function Hero() {
 
         <div className="relative mt-10 flex items-end px-5 lg:static lg:mt-0 lg:block lg:p-0">
           <img src={door} width={556} height={810} alt="Eingang zur Ordination in der Hintzerstraße 10 mit dem Schild von Dr. Esther Wild"
-            className="relative z-10 -mb-12 w-[36%] rounded-card object-cover sm:w-[30%] lg:absolute lg:-bottom-24 lg:left-[3%] lg:mb-0 lg:w-[21%]" />
+            className="relative z-10 -mb-5 w-[36%] rounded-card object-cover sm:w-[30%] lg:absolute lg:-bottom-5 lg:left-[3%] lg:mb-0 lg:w-[21%]" />
           <img src={woman} width={627} height={872} alt="Schwangere Frau sitzt lächelnd im Schneidersitz und hält ihren Bauch"
             className="-mr-5 ml-auto w-[66%] max-w-[400px] lg:absolute lg:right-[0.5%] lg:bottom-0 lg:mr-0 lg:w-[31%] lg:max-w-none" />
         </div>

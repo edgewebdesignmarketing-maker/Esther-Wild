@@ -8,7 +8,7 @@ const services = [
 
 export function Services() {
   return (
-    <section id="leistungen" className="section-y lg:pt-56">
+    <section id="leistungen" className="section-y lg:pt-40">
       <div className="wrap">
         <div className="flex flex-col gap-8 lg:flex-row lg:items-end lg:justify-between">
           <div>
