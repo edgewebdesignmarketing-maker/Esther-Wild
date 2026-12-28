@@ -13,7 +13,7 @@ export function Nav() {
           <nav aria-label="Hauptmenü" className="hidden gap-7 text-[15px] lg:flex">
             {links.map(([label, href]) => <a key={href} href={href} className="py-2 transition-colors hover:text-berry">{label}</a>)}
           </nav>
-          <div className="hidden justify-self-end lg:block"><FlowButton text="Termin anfragen" href="#termin" /></div>
+          <div className="hidden justify-self-end lg:block"><FlowButton text="Termin anfragen" href="#termin" variant="outline" /></div>
           <button type="button" aria-expanded={open} aria-controls="mobile-menu" aria-label={open ? "Menü schließen" : "Menü öffnen"} onClick={() => setOpen(!open)} className="grid size-12 cursor-pointer place-items-center rounded-full lg:hidden">
             {open ? <X className="size-6" /> : <Menu className="size-6" />}
           </button>

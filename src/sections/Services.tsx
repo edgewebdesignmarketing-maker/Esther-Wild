@@ -13,7 +13,7 @@ export function Services() {
         <div className="flex flex-col gap-8 lg:flex-row lg:items-end lg:justify-between">
           <div>
             <h2 className="title max-w-[13ch]">Frauenheilkunde & Geburtshilfe in 1030 Wien</h2>
-            <p className="mt-5 max-w-[30rem] text-[17px] leading-relaxed text-ink-soft">Von der ersten Kontrolle bis zu den Wechseljahren bleibt eine Ärztin für Sie zuständig.</p>
+            <p className="mt-5 max-w-[30rem] text-lg leading-relaxed text-ink-soft">Von der ersten Kontrolle bis zu den Wechseljahren bleibt eine Ärztin für Sie zuständig.</p>
           </div>
           <a href="#termin" className="group inline-flex items-center gap-2 self-start font-serif text-3xl transition-colors hover:text-berry lg:self-auto">
             Termin anfragen

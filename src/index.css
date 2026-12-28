@@ -11,6 +11,7 @@
   --font-sans: "Instrument Sans Variable", system-ui, sans-serif;
   --font-serif: "Instrument Serif", Georgia, serif;
   --radius-card: 24px;
+  --ease-out-soft: cubic-bezier(0.22, 1, 0.36, 1);
   --shadow-lift: 0 10px 25px rgb(0 0 0 / 0.06);
 }
 

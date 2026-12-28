@@ -17,7 +17,7 @@ export function Process() {
               <span aria-hidden className="grid size-12 place-items-center rounded-full bg-blush font-serif text-2xl text-berry-deep ring-8 ring-paper">{i + 1}</span>
               <div className="lg:mt-7">
                 <h3 className="text-[1.9rem] leading-tight">{title}</h3>
-                <p className="mt-2 max-w-[17rem] leading-relaxed text-ink-soft">{text}</p>
+                <p className="mt-2 max-w-[17rem] text-[15px] leading-relaxed text-ink-soft">{text}</p>
               </div>
             </li>
           ))}
